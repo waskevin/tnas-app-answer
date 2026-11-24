@@ -1,0 +1,12 @@
+{
+  "name": "Answer",
+  "source": "https://answer.apache.org",
+  "docker_image": "answerdev/answer:latest",
+  "version": "latest",
+  "repository": "https://github.com/waskevin/tnas-app-answer",
+  "architectures": [
+    "linux/amd64",
+    "linux/arm64"
+  ],
+  "submission_status": "not_submitted"
+}

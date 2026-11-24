@@ -1,0 +1,6 @@
+services:
+  answer:
+    image: answerdev/answer:latest
+    restart: unless-stopped
+    environment:
+      TZ: Asia/Shanghai
