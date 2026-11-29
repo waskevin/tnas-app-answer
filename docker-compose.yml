@@ -4,3 +4,7 @@ services:
     restart: unless-stopped
     environment:
       TZ: Asia/Shanghai
+    ports:
+      - "10037:80"
+    volumes:
+      - ./data:/data

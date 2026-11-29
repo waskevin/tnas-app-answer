@@ -1,6 +1,6 @@
 # Answer for TerraMaster TOS
 
-用于 TerraMaster TOS 的容器应用说明与发布准备材料。
+Apache Answer 是一个自托管问答、社区论坛和内部知识库平台，支持插件扩展。
 
 ## 应用信息
 
@@ -14,7 +14,7 @@
 docker run -d --name answer --restart unless-stopped -e TZ=Asia/Shanghai answerdev/answer:latest
 ```
 
-请按上游文档配置持久化目录和端口；仓库不包含密码、令牌或私钥。
+官方 Docker 部署使用容器端口 80，并将 `/data` 持久化（默认包含 SQLite 数据库、缓存和上传文件）；本 TOS 包映射宿主端口 10037。
 
 ## 状态
 
