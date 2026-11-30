@@ -16,8 +16,6 @@ docker run -d --name answer --restart unless-stopped -e TZ=Asia/Shanghai answerd
 
 官方 Docker 部署使用容器端口 80，并将 `/data` 持久化（默认包含 SQLite 数据库、缓存和上传文件）；本 TOS 包映射宿主端口 10037。
 
-## 状态
-
 ## 应用简介
 
 本文档说明本应用在 TerraMaster TOS 上的部署与使用方式；具体功能以应用本身及上游项目文档为准。
