@@ -18,6 +18,3 @@ docker run -d --name answer --restart unless-stopped -e TZ=Asia/Shanghai answerd
 
 ## 状态
 
-- 本地说明材料已准备。
-- TerraMaster 审核：未提交。
-- 本仓库仅用于应用说明与打包准备。
